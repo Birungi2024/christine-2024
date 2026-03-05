@@ -1,0 +1,62 @@
+html {
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+background-image: url(images/image.png);
+ 
+}
+.card-img-top {
+  border-radius: 50%;   
+  width: 150px;         
+  height: 150px;       
+  border: 2px solid #333; 
+}
+
+.col-md-6{
+  color: white
+}
+
+section {
+  scroll-margin-top: 70px;
+  color: brown;
+}
+
+h2,h1,h3 {
+  font-weight: bold;
+  color: red;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+.btn-dark:hover {
+  background-color:violet
+}
+.card-title{
+  color: red;
+  font-size: large;
+  font-weight: bold;
+
+}
+#home{
+ font-size: 3rem;
+color: brown;
+}
+
+
+.section-title {
+  font-size: 3rem;
+
+}
+
+
+
+
+
+
